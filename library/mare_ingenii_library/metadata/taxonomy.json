@@ -1,0 +1,195 @@
+{
+  "Astronomy": [
+    {
+      "id": "MI-0001",
+      "title": "The Solar System",
+      "slug": "solar-system"
+    },
+    {
+      "id": "MI-0002",
+      "title": "The Sun",
+      "slug": "sun"
+    },
+    {
+      "id": "MI-0003",
+      "title": "Mercury",
+      "slug": "mercury"
+    },
+    {
+      "id": "MI-0004",
+      "title": "Venus",
+      "slug": "venus"
+    },
+    {
+      "id": "MI-0005",
+      "title": "Earth",
+      "slug": "earth"
+    },
+    {
+      "id": "MI-0006",
+      "title": "Mars",
+      "slug": "mars"
+    },
+    {
+      "id": "MI-0007",
+      "title": "Jupiter",
+      "slug": "jupiter"
+    },
+    {
+      "id": "MI-0008",
+      "title": "Saturn",
+      "slug": "saturn"
+    },
+    {
+      "id": "MI-0009",
+      "title": "Uranus",
+      "slug": "uranus"
+    },
+    {
+      "id": "MI-0010",
+      "title": "Neptune",
+      "slug": "neptune"
+    },
+    {
+      "id": "MI-0011",
+      "title": "Stars",
+      "slug": "stars"
+    },
+    {
+      "id": "MI-0012",
+      "title": "Galaxies",
+      "slug": "galaxies"
+    }
+  ],
+  "Physics": [
+    {
+      "id": "MI-0013",
+      "title": "Classical Mechanics",
+      "slug": "classical-mechanics"
+    },
+    {
+      "id": "MI-0014",
+      "title": "Thermodynamics",
+      "slug": "thermodynamics"
+    },
+    {
+      "id": "MI-0015",
+      "title": "Electromagnetism",
+      "slug": "electromagnetism"
+    },
+    {
+      "id": "MI-0016",
+      "title": "Quantum Mechanics",
+      "slug": "quantum-mechanics"
+    }
+  ],
+  "Mathematics": [
+    {
+      "id": "MI-0017",
+      "title": "Calculus",
+      "slug": "calculus"
+    },
+    {
+      "id": "MI-0018",
+      "title": "Prime Numbers",
+      "slug": "prime-numbers"
+    }
+  ],
+  "Biology": [
+    {
+      "id": "MI-0019",
+      "title": "Evolution by Natural Selection",
+      "slug": "evolution-natural-selection"
+    },
+    {
+      "id": "MI-0020",
+      "title": "The Cell",
+      "slug": "cell-biology"
+    },
+    {
+      "id": "MI-0021",
+      "title": "DNA and Genetics",
+      "slug": "dna-genetics"
+    }
+  ],
+  "Earth Science": [
+    {
+      "id": "MI-0022",
+      "title": "Plate Tectonics",
+      "slug": "plate-tectonics"
+    },
+    {
+      "id": "MI-0023",
+      "title": "The Water Cycle",
+      "slug": "water-cycle"
+    }
+  ],
+  "History": [
+    {
+      "id": "MI-0024",
+      "title": "The Neolithic Revolution",
+      "slug": "neolithic-revolution"
+    },
+    {
+      "id": "MI-0025",
+      "title": "The Industrial Revolution",
+      "slug": "industrial-revolution"
+    }
+  ],
+  "Philosophy": [
+    {
+      "id": "MI-0026",
+      "title": "Ethics",
+      "slug": "ethics"
+    }
+  ],
+  "Computing": [
+    {
+      "id": "MI-0027",
+      "title": "The Internet",
+      "slug": "internet"
+    }
+  ],
+  "Economics": [
+    {
+      "id": "MI-0028",
+      "title": "Supply and Demand",
+      "slug": "supply-and-demand"
+    }
+  ],
+  "Geography": [
+    {
+      "id": "MI-0029",
+      "title": "Climate and Weather",
+      "slug": "climate-and-weather"
+    }
+  ],
+  "Medicine & Health": [
+    {
+      "id": "MI-0030",
+      "title": "The Human Immune System",
+      "slug": "immune-system"
+    }
+  ],
+  "Technology": [
+    {
+      "id": "MI-0031",
+      "title": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    }
+  ],
+  "Environment": [
+    {
+      "id": "MI-0032",
+      "title": "Biodiversity",
+      "slug": "biodiversity"
+    }
+  ],
+  "Law & Society": [
+    {
+      "id": "MI-0033",
+      "title": "The Rule of Law",
+      "slug": "rule-of-law"
+    }
+  ]
+}

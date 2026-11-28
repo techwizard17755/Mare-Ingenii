@@ -1,0 +1,719 @@
+[
+  {
+    "category": "Astronomy",
+    "title": "The Solar System",
+    "slug": "solar-system",
+    "summary": "The gravitationally bound planetary system centred on the Sun.",
+    "body": "## Overview\nThe Solar System is the collection of objects gravitationally bound to the Sun. It includes eight planets, officially recognised dwarf planets, hundreds of moons, and vast populations of asteroids, comets and smaller bodies. It occupies a small region of the Milky Way, in the Orion Spur, a minor structure between larger spiral arms.\n\nThe Sun contains overwhelmingly most of the system’s mass. Its gravity governs the orbits of planets and smaller bodies, while its light and heat drive many processes on Earth. The planets travel around the Sun on elliptical paths that are close to a common plane and move in the same general direction. This shared arrangement is important evidence for the system’s formation from a rotating disc.\n\n## Formation and structure\nThe Solar System formed approximately 4.6 billion years ago when a region of a cold interstellar cloud collapsed under gravity. The collapsing material flattened into a rotating disc. Most mass gathered at the centre, where pressure and temperature eventually became sufficient for hydrogen fusion to begin in the young Sun. Dust and ice in the surrounding disc collided and accumulated into progressively larger bodies. These planetesimals grew into planetary embryos and, eventually, planets.\n\nClose to the young Sun, high temperatures favoured rock and metal, helping produce the four terrestrial planets: Mercury, Venus, Earth and Mars. Farther out, colder conditions allowed volatile compounds to remain solid, contributing to the formation of the giant planets Jupiter, Saturn, Uranus and Neptune. The asteroid belt contains surviving material that never became a planet. Beyond Neptune lies the Kuiper Belt, while the distant Oort Cloud is a hypothesised reservoir of icy bodies inferred partly from comet orbits.\n\n## Small bodies and exploration\nComets contain substantial ice and can develop bright comas and tails when solar heating releases gas and dust. Asteroids are predominantly rocky or metallic bodies, especially abundant in the main belt between Mars and Jupiter. Meteoroids are smaller fragments; when they enter an atmosphere and glow they are meteors, and surviving pieces reaching the ground are meteorites.\n\nSpacecraft have transformed the study of this system, visiting every planet and examining asteroids, comets and dwarf planets at close range. The Solar System remains an active research environment: its surfaces, atmospheres, magnetic fields and internal oceans provide laboratories for understanding planetary evolution and assessing where life might be possible. Earth remains the only world on which life is confirmed.",
+    "references": [
+      "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "https://science.nasa.gov/solar-system/planets/",
+      "https://science.nasa.gov/solar-system/"
+    ],
+    "keywords": [
+      "Sun",
+      "planets",
+      "planetary science",
+      "asteroids",
+      "comets"
+    ],
+    "id": "MI-0001",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 399,
+    "path": "articles/astronomy/solar-system.md"
+  },
+  {
+    "category": "Astronomy",
+    "title": "The Sun",
+    "slug": "sun",
+    "summary": "The star at the centre of the Solar System and the principal source of energy for Earth’s surface environment.",
+    "body": "## Nature and internal structure\nThe Sun is a star: a self-gravitating sphere of hot plasma in which nuclear fusion releases energy. It is composed primarily of hydrogen and helium. Its immense gravity compresses its interior, producing the temperature and pressure needed for hydrogen nuclei to fuse into helium in the core. The small difference in mass between the initial and final nuclei is released as energy, in accordance with mass–energy equivalence.\n\nEnergy moves outward from the core through the radiative and convective regions before escaping from the visible surface, the photosphere. Above it are the chromosphere and corona, the latter extending millions of kilometres into space. The corona is unexpectedly much hotter than the photosphere, a longstanding subject of solar physics.\n\n## Activity and influence\nThe Sun is not a solid body, so different latitudes rotate at different rates. Its magnetic field is continually shaped by the movement of electrically conducting plasma. Magnetic activity produces sunspots, flares and coronal mass ejections. These events contribute to space weather: changing conditions in the solar wind and near-Earth space that can affect satellites, radio communication, navigation systems and power infrastructure.\n\nThe stream of charged particles flowing outward from the Sun is called the solar wind. It creates the heliosphere, a vast bubble surrounding the Solar System. Where the solar wind meets the interstellar environment, the heliosphere forms a complex boundary.\n\n## Importance to Earth\nSolar radiation powers photosynthesis, influences atmospheric and oceanic circulation, and provides the energy that supports most surface ecosystems. Earth’s distance, atmosphere, rotation and magnetic environment all shape how this energy affects the planet. Solar output varies slightly over time, while human-caused greenhouse-gas emissions are the dominant driver of the rapid global warming observed in recent decades. The distinction matters: solar variability is real, but it does not explain the modern warming trend.",
+    "references": [
+      "https://science.nasa.gov/sun/facts/",
+      "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "https://science.nasa.gov/heliophysics/"
+    ],
+    "keywords": [
+      "stellar physics",
+      "fusion",
+      "space weather",
+      "heliosphere"
+    ],
+    "id": "MI-0002",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 304,
+    "path": "articles/astronomy/sun.md"
+  },
+  {
+    "category": "Astronomy",
+    "title": "Mercury",
+    "slug": "mercury",
+    "summary": "Mercury: the smallest planet and the closest to the Sun.",
+    "body": "## Overview\nMercury is the smallest planet and the closest to the Sun. It is one of the eight planets orbiting the Sun. Planetary scientists compare worlds through their mass, radius, composition, atmosphere, internal structure, magnetic environment, moons and orbital properties. A planet’s present appearance reflects both its original formation and billions of years of subsequent geological and atmospheric change.\n\n## Place in the Solar System\nThe four inner planets—Mercury, Venus, Earth and Mars—are terrestrial worlds with rocky surfaces. The outer planets—Jupiter, Saturn, Uranus and Neptune—are giant planets. Jupiter and Saturn are commonly described as gas giants, while Uranus and Neptune are ice giants because their interiors contain larger proportions of water-, ammonia- and methane-related compounds. These labels describe broad bulk composition rather than literal frozen surfaces.\n\n## Scientific significance\nStudying Mercury helps scientists test models of planetary formation and evolution. Comparisons with Earth reveal how different combinations of size, distance from the Sun, atmosphere, rotation and geological activity produce different environments. Orbital spacecraft, landers, telescopes and measurements of gravitational and magnetic fields provide complementary evidence.\n\n## Open questions\nImportant questions vary by world but include the history of its interior, the origin and evolution of its atmosphere, the role of impacts, and the interactions between its surface and space environment. Planetary knowledge changes as missions return new measurements; numerical values and mission status should therefore be checked against current mission archives before an article is updated.",
+    "references": [
+      "https://science.nasa.gov/solar-system/planets/",
+      "https://science.nasa.gov/solar-system/solar-system-facts/"
+    ],
+    "keywords": [
+      "planet",
+      "planetary science",
+      "Solar System"
+    ],
+    "id": "MI-0003",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 237,
+    "path": "articles/astronomy/mercury.md"
+  },
+  {
+    "category": "Astronomy",
+    "title": "Venus",
+    "slug": "venus",
+    "summary": "Venus: a rocky planet with an extremely dense carbon-dioxide atmosphere.",
+    "body": "## Overview\nVenus is a rocky planet with an extremely dense carbon-dioxide atmosphere. It is one of the eight planets orbiting the Sun. Planetary scientists compare worlds through their mass, radius, composition, atmosphere, internal structure, magnetic environment, moons and orbital properties. A planet’s present appearance reflects both its original formation and billions of years of subsequent geological and atmospheric change.\n\n## Place in the Solar System\nThe four inner planets—Mercury, Venus, Earth and Mars—are terrestrial worlds with rocky surfaces. The outer planets—Jupiter, Saturn, Uranus and Neptune—are giant planets. Jupiter and Saturn are commonly described as gas giants, while Uranus and Neptune are ice giants because their interiors contain larger proportions of water-, ammonia- and methane-related compounds. These labels describe broad bulk composition rather than literal frozen surfaces.\n\n## Scientific significance\nStudying Venus helps scientists test models of planetary formation and evolution. Comparisons with Earth reveal how different combinations of size, distance from the Sun, atmosphere, rotation and geological activity produce different environments. Orbital spacecraft, landers, telescopes and measurements of gravitational and magnetic fields provide complementary evidence.\n\n## Open questions\nImportant questions vary by world but include the history of its interior, the origin and evolution of its atmosphere, the role of impacts, and the interactions between its surface and space environment. Planetary knowledge changes as missions return new measurements; numerical values and mission status should therefore be checked against current mission archives before an article is updated.",
+    "references": [
+      "https://science.nasa.gov/solar-system/planets/",
+      "https://science.nasa.gov/solar-system/solar-system-facts/"
+    ],
+    "keywords": [
+      "planet",
+      "planetary science",
+      "Solar System"
+    ],
+    "id": "MI-0004",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 237,
+    "path": "articles/astronomy/venus.md"
+  },
+  {
+    "category": "Astronomy",
+    "title": "Earth",
+    "slug": "earth",
+    "summary": "Earth: the only world currently known to support life.",
+    "body": "## Overview\nEarth is the only world currently known to support life. It is one of the eight planets orbiting the Sun. Planetary scientists compare worlds through their mass, radius, composition, atmosphere, internal structure, magnetic environment, moons and orbital properties. A planet’s present appearance reflects both its original formation and billions of years of subsequent geological and atmospheric change.\n\n## Place in the Solar System\nThe four inner planets—Mercury, Venus, Earth and Mars—are terrestrial worlds with rocky surfaces. The outer planets—Jupiter, Saturn, Uranus and Neptune—are giant planets. Jupiter and Saturn are commonly described as gas giants, while Uranus and Neptune are ice giants because their interiors contain larger proportions of water-, ammonia- and methane-related compounds. These labels describe broad bulk composition rather than literal frozen surfaces.\n\n## Scientific significance\nStudying Earth helps scientists test models of planetary formation and evolution. Comparisons with Earth reveal how different combinations of size, distance from the Sun, atmosphere, rotation and geological activity produce different environments. Orbital spacecraft, landers, telescopes and measurements of gravitational and magnetic fields provide complementary evidence.\n\n## Open questions\nImportant questions vary by world but include the history of its interior, the origin and evolution of its atmosphere, the role of impacts, and the interactions between its surface and space environment. Planetary knowledge changes as missions return new measurements; numerical values and mission status should therefore be checked against current mission archives before an article is updated.",
+    "references": [
+      "https://science.nasa.gov/solar-system/planets/",
+      "https://science.nasa.gov/solar-system/solar-system-facts/"
+    ],
+    "keywords": [
+      "planet",
+      "planetary science",
+      "Solar System"
+    ],
+    "id": "MI-0005",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 236,
+    "path": "articles/astronomy/earth.md"
+  },
+  {
+    "category": "Astronomy",
+    "title": "Mars",
+    "slug": "mars",
+    "summary": "Mars: a cold desert world with a geological record of ancient water.",
+    "body": "## Overview\nMars is a cold desert world with a geological record of ancient water. It is one of the eight planets orbiting the Sun. Planetary scientists compare worlds through their mass, radius, composition, atmosphere, internal structure, magnetic environment, moons and orbital properties. A planet’s present appearance reflects both its original formation and billions of years of subsequent geological and atmospheric change.\n\n## Place in the Solar System\nThe four inner planets—Mercury, Venus, Earth and Mars—are terrestrial worlds with rocky surfaces. The outer planets—Jupiter, Saturn, Uranus and Neptune—are giant planets. Jupiter and Saturn are commonly described as gas giants, while Uranus and Neptune are ice giants because their interiors contain larger proportions of water-, ammonia- and methane-related compounds. These labels describe broad bulk composition rather than literal frozen surfaces.\n\n## Scientific significance\nStudying Mars helps scientists test models of planetary formation and evolution. Comparisons with Earth reveal how different combinations of size, distance from the Sun, atmosphere, rotation and geological activity produce different environments. Orbital spacecraft, landers, telescopes and measurements of gravitational and magnetic fields provide complementary evidence.\n\n## Open questions\nImportant questions vary by world but include the history of its interior, the origin and evolution of its atmosphere, the role of impacts, and the interactions between its surface and space environment. Planetary knowledge changes as missions return new measurements; numerical values and mission status should therefore be checked against current mission archives before an article is updated.",
+    "references": [
+      "https://science.nasa.gov/solar-system/planets/",
+      "https://science.nasa.gov/solar-system/solar-system-facts/"
+    ],
+    "keywords": [
+      "planet",
+      "planetary science",
+      "Solar System"
+    ],
+    "id": "MI-0006",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 239,
+    "path": "articles/astronomy/mars.md"
+  },
+  {
+    "category": "Astronomy",
+    "title": "Jupiter",
+    "slug": "jupiter",
+    "summary": "Jupiter: the largest planet, a gas giant with a complex moon system.",
+    "body": "## Overview\nJupiter is the largest planet, a gas giant with a complex moon system. It is one of the eight planets orbiting the Sun. Planetary scientists compare worlds through their mass, radius, composition, atmosphere, internal structure, magnetic environment, moons and orbital properties. A planet’s present appearance reflects both its original formation and billions of years of subsequent geological and atmospheric change.\n\n## Place in the Solar System\nThe four inner planets—Mercury, Venus, Earth and Mars—are terrestrial worlds with rocky surfaces. The outer planets—Jupiter, Saturn, Uranus and Neptune—are giant planets. Jupiter and Saturn are commonly described as gas giants, while Uranus and Neptune are ice giants because their interiors contain larger proportions of water-, ammonia- and methane-related compounds. These labels describe broad bulk composition rather than literal frozen surfaces.\n\n## Scientific significance\nStudying Jupiter helps scientists test models of planetary formation and evolution. Comparisons with Earth reveal how different combinations of size, distance from the Sun, atmosphere, rotation and geological activity produce different environments. Orbital spacecraft, landers, telescopes and measurements of gravitational and magnetic fields provide complementary evidence.\n\n## Open questions\nImportant questions vary by world but include the history of its interior, the origin and evolution of its atmosphere, the role of impacts, and the interactions between its surface and space environment. Planetary knowledge changes as missions return new measurements; numerical values and mission status should therefore be checked against current mission archives before an article is updated.",
+    "references": [
+      "https://science.nasa.gov/solar-system/planets/",
+      "https://science.nasa.gov/solar-system/solar-system-facts/"
+    ],
+    "keywords": [
+      "planet",
+      "planetary science",
+      "Solar System"
+    ],
+    "id": "MI-0007",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 239,
+    "path": "articles/astronomy/jupiter.md"
+  },
+  {
+    "category": "Astronomy",
+    "title": "Saturn",
+    "slug": "saturn",
+    "summary": "Saturn: a gas giant distinguished by its extensive ring system.",
+    "body": "## Overview\nSaturn is a gas giant distinguished by its extensive ring system. It is one of the eight planets orbiting the Sun. Planetary scientists compare worlds through their mass, radius, composition, atmosphere, internal structure, magnetic environment, moons and orbital properties. A planet’s present appearance reflects both its original formation and billions of years of subsequent geological and atmospheric change.\n\n## Place in the Solar System\nThe four inner planets—Mercury, Venus, Earth and Mars—are terrestrial worlds with rocky surfaces. The outer planets—Jupiter, Saturn, Uranus and Neptune—are giant planets. Jupiter and Saturn are commonly described as gas giants, while Uranus and Neptune are ice giants because their interiors contain larger proportions of water-, ammonia- and methane-related compounds. These labels describe broad bulk composition rather than literal frozen surfaces.\n\n## Scientific significance\nStudying Saturn helps scientists test models of planetary formation and evolution. Comparisons with Earth reveal how different combinations of size, distance from the Sun, atmosphere, rotation and geological activity produce different environments. Orbital spacecraft, landers, telescopes and measurements of gravitational and magnetic fields provide complementary evidence.\n\n## Open questions\nImportant questions vary by world but include the history of its interior, the origin and evolution of its atmosphere, the role of impacts, and the interactions between its surface and space environment. Planetary knowledge changes as missions return new measurements; numerical values and mission status should therefore be checked against current mission archives before an article is updated.",
+    "references": [
+      "https://science.nasa.gov/solar-system/planets/",
+      "https://science.nasa.gov/solar-system/solar-system-facts/"
+    ],
+    "keywords": [
+      "planet",
+      "planetary science",
+      "Solar System"
+    ],
+    "id": "MI-0008",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 237,
+    "path": "articles/astronomy/saturn.md"
+  },
+  {
+    "category": "Astronomy",
+    "title": "Uranus",
+    "slug": "uranus",
+    "summary": "Uranus: an ice giant with an extreme axial tilt.",
+    "body": "## Overview\nUranus is an ice giant with an extreme axial tilt. It is one of the eight planets orbiting the Sun. Planetary scientists compare worlds through their mass, radius, composition, atmosphere, internal structure, magnetic environment, moons and orbital properties. A planet’s present appearance reflects both its original formation and billions of years of subsequent geological and atmospheric change.\n\n## Place in the Solar System\nThe four inner planets—Mercury, Venus, Earth and Mars—are terrestrial worlds with rocky surfaces. The outer planets—Jupiter, Saturn, Uranus and Neptune—are giant planets. Jupiter and Saturn are commonly described as gas giants, while Uranus and Neptune are ice giants because their interiors contain larger proportions of water-, ammonia- and methane-related compounds. These labels describe broad bulk composition rather than literal frozen surfaces.\n\n## Scientific significance\nStudying Uranus helps scientists test models of planetary formation and evolution. Comparisons with Earth reveal how different combinations of size, distance from the Sun, atmosphere, rotation and geological activity produce different environments. Orbital spacecraft, landers, telescopes and measurements of gravitational and magnetic fields provide complementary evidence.\n\n## Open questions\nImportant questions vary by world but include the history of its interior, the origin and evolution of its atmosphere, the role of impacts, and the interactions between its surface and space environment. Planetary knowledge changes as missions return new measurements; numerical values and mission status should therefore be checked against current mission archives before an article is updated.",
+    "references": [
+      "https://science.nasa.gov/solar-system/planets/",
+      "https://science.nasa.gov/solar-system/solar-system-facts/"
+    ],
+    "keywords": [
+      "planet",
+      "planetary science",
+      "Solar System"
+    ],
+    "id": "MI-0009",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 236,
+    "path": "articles/astronomy/uranus.md"
+  },
+  {
+    "category": "Astronomy",
+    "title": "Neptune",
+    "slug": "neptune",
+    "summary": "Neptune: a distant ice giant with powerful atmospheric winds.",
+    "body": "## Overview\nNeptune is a distant ice giant with powerful atmospheric winds. It is one of the eight planets orbiting the Sun. Planetary scientists compare worlds through their mass, radius, composition, atmosphere, internal structure, magnetic environment, moons and orbital properties. A planet’s present appearance reflects both its original formation and billions of years of subsequent geological and atmospheric change.\n\n## Place in the Solar System\nThe four inner planets—Mercury, Venus, Earth and Mars—are terrestrial worlds with rocky surfaces. The outer planets—Jupiter, Saturn, Uranus and Neptune—are giant planets. Jupiter and Saturn are commonly described as gas giants, while Uranus and Neptune are ice giants because their interiors contain larger proportions of water-, ammonia- and methane-related compounds. These labels describe broad bulk composition rather than literal frozen surfaces.\n\n## Scientific significance\nStudying Neptune helps scientists test models of planetary formation and evolution. Comparisons with Earth reveal how different combinations of size, distance from the Sun, atmosphere, rotation and geological activity produce different environments. Orbital spacecraft, landers, telescopes and measurements of gravitational and magnetic fields provide complementary evidence.\n\n## Open questions\nImportant questions vary by world but include the history of its interior, the origin and evolution of its atmosphere, the role of impacts, and the interactions between its surface and space environment. Planetary knowledge changes as missions return new measurements; numerical values and mission status should therefore be checked against current mission archives before an article is updated.",
+    "references": [
+      "https://science.nasa.gov/solar-system/planets/",
+      "https://science.nasa.gov/solar-system/solar-system-facts/"
+    ],
+    "keywords": [
+      "planet",
+      "planetary science",
+      "Solar System"
+    ],
+    "id": "MI-0010",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 236,
+    "path": "articles/astronomy/neptune.md"
+  },
+  {
+    "category": "Astronomy",
+    "title": "Stars",
+    "slug": "stars",
+    "summary": "Self-gravitating luminous objects powered for most of their lives by nuclear fusion.",
+    "body": "## What is a star?\nA star is a massive, gravitationally bound object made primarily of hot plasma. In its core, nuclear reactions release energy that helps resist gravitational contraction. For much of a star’s life, the inward pull of gravity is balanced by pressure generated by its hot interior. This long-lived balance is called hydrostatic equilibrium.\n\n## Birth\nStars form in cold, dense regions of molecular clouds. Gravity causes parts of a cloud to contract, while rotation and magnetic fields influence the collapse. Material gathers into a protostar surrounded by gas and dust. As the central temperature and pressure rise, hydrogen fusion can begin. The object then enters the main-sequence phase, during which it converts hydrogen into helium in its core.\n\n## Evolution and stellar remnants\nA star’s mass is the principal factor determining its evolution. Sun-like stars eventually exhaust core hydrogen, expand into red giants and shed outer layers. Their cores become white dwarfs. More massive stars can undergo successive stages of fusion and may end in core-collapse supernovae, leaving neutron stars or black holes, depending on the core’s properties. The details depend on mass loss, composition, rotation and interactions with companion stars.\n\n## Why stars matter\nStars produce many of the chemical elements from which planets and living organisms are made. Stellar winds and explosions return material to interstellar space, enriching future generations of stars and planets. By measuring stellar brightness, spectra, motion and variability, astronomers infer temperature, composition, distance, mass and age. Stars are therefore both astronomical objects and the engines of galactic chemical evolution.",
+    "references": [
+      "https://science.nasa.gov/sun/facts/",
+      "https://science.nasa.gov/universe/stars/"
+    ],
+    "keywords": [
+      "astrophysics",
+      "nuclear fusion",
+      "stellar evolution"
+    ],
+    "id": "MI-0011",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 259,
+    "path": "articles/astronomy/stars.md"
+  },
+  {
+    "category": "Astronomy",
+    "title": "Galaxies",
+    "slug": "galaxies",
+    "summary": "Large gravitationally bound systems of stars, gas, dust, dark matter and other components.",
+    "body": "## Definition and components\nA galaxy is a vast system held together by gravity. Its contents include stars, stellar remnants, interstellar gas and dust, star clusters, planetary systems and a much larger dark-matter component inferred from gravitational effects. Many large galaxies also host a supermassive black hole in their central regions.\n\n## Main forms\nGalaxies are often classified by visible structure. Spiral galaxies have flattened discs, spiral arms and central bulges. Elliptical galaxies range from nearly spherical to elongated and often contain older stellar populations with relatively little cold gas. Irregular galaxies lack a clear large-scale shape. These categories are useful descriptions, but galaxies can change form through interactions, mergers, gas accretion and internal processes.\n\n## Formation and evolution\nGalaxies developed from small early density fluctuations in the young universe. Dark matter helped create gravitational wells into which ordinary matter fell. Gas cooled, formed stars and assembled into larger structures. Over cosmic time, galaxies grew through star formation and mergers, while feedback from stars and active galactic nuclei affected the supply and state of gas.\n\n## The Milky Way\nThe Solar System is part of the Milky Way, a barred spiral galaxy. We observe it from within its disc, making its full structure difficult to map. Astronomers combine star positions, motions, distances, gas observations and infrared surveys to reconstruct its shape and history. Galaxies are not isolated islands: they form groups, clusters and larger cosmic structures connected by filaments and separated by vast voids.",
+    "references": [
+      "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "https://science.nasa.gov/universe/galaxies/"
+    ],
+    "keywords": [
+      "cosmology",
+      "Milky Way",
+      "dark matter"
+    ],
+    "id": "MI-0012",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 244,
+    "path": "articles/astronomy/galaxies.md"
+  },
+  {
+    "category": "Physics",
+    "title": "Classical Mechanics",
+    "slug": "classical-mechanics",
+    "summary": "The branch of physics describing motion and the forces that change it.",
+    "body": "## Scope\nClassical mechanics studies the motion of bodies under the influence of forces. It includes the laws of motion developed by Isaac Newton, conservation principles, rotational dynamics, oscillations and orbital mechanics. It is highly successful for everyday objects moving far below the speed of light and at scales much larger than atoms.\n\n## Newton’s laws\nNewton’s first law states that an object remains at rest or moves at constant velocity unless acted upon by a net external force. The second law relates net force to the rate of change of momentum; for constant mass it is commonly written F = ma. The third law states that when one body exerts a force on another, the second exerts an equal and opposite force on the first. The paired forces act on different bodies.\n\n## Conservation principles\nIn an isolated system, total momentum is conserved. Under appropriate conditions, mechanical energy is conserved as kinetic and potential energy are transformed. Angular momentum is conserved when the net external torque is zero. These principles often solve problems more directly than tracking every force throughout a motion.\n\n## Limits and continuing value\nClassical mechanics is an approximation within a wider physical framework. At very high speeds, special relativity is needed; at atomic and subatomic scales, quantum mechanics is essential. Nevertheless, classical mechanics remains indispensable in engineering, architecture, transport, robotics, astronomy and the design of machines. Its equations are also central to numerical simulation and modern control systems.",
+    "references": [
+      "https://openstax.org/subjects/science",
+      "https://www.britannica.com/science/classical-mechanics"
+    ],
+    "keywords": [
+      "Newton",
+      "force",
+      "motion",
+      "energy"
+    ],
+    "id": "MI-0013",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 243,
+    "path": "articles/physics/classical-mechanics.md"
+  },
+  {
+    "category": "Physics",
+    "title": "Thermodynamics",
+    "slug": "thermodynamics",
+    "summary": "The study of heat, work, temperature and energy transformations.",
+    "body": "## Foundations\nThermodynamics describes how energy is transferred and transformed, especially in systems containing many particles. It uses macroscopic properties such as temperature, pressure, volume and internal energy rather than following every molecule individually. Its laws apply to engines, refrigerators, chemical reactions, stars, biological processes and the climate system.\n\n## The laws\nThe zeroth law establishes the transitive nature of thermal equilibrium and provides the basis for temperature measurement. The first law expresses energy conservation: a system’s change in internal energy is related to heat supplied and work done. The second law introduces entropy and explains why natural processes have a preferred direction; in an isolated system, total entropy does not decrease. The third law describes the behaviour of entropy as temperature approaches absolute zero for an ideal perfect crystal.\n\n## Heat, work and engines\nHeat is energy transferred because of a temperature difference. Work is energy transferred through an organised macroscopic interaction, such as compression or expansion. Heat engines convert some energy supplied as heat into work, but no cyclic engine can convert all absorbed heat into useful work. Refrigerators and heat pumps use work to move thermal energy from a colder region to a warmer one.\n\n## Entropy and applications\nEntropy is a state function associated with the number of microscopic arrangements compatible with a macroscopic state. It is not simply a measure of disorder in every context. Thermodynamics sets limits on efficiency and explains why energy quality matters: total energy is conserved, yet its ability to perform useful work can diminish. These ideas underpin power generation, materials science, chemical engineering and environmental analysis.",
+    "references": [
+      "https://openstax.org/subjects/science",
+      "https://www.britannica.com/science/thermodynamics"
+    ],
+    "keywords": [
+      "entropy",
+      "heat",
+      "energy",
+      "physics"
+    ],
+    "id": "MI-0014",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 266,
+    "path": "articles/physics/thermodynamics.md"
+  },
+  {
+    "category": "Physics",
+    "title": "Electromagnetism",
+    "slug": "electromagnetism",
+    "summary": "The unified physical theory of electric and magnetic fields and their interactions with charged matter.",
+    "body": "## Electric and magnetic phenomena\nElectromagnetism describes electric charge, electric fields, magnetic fields and electromagnetic radiation. Electric charges create electric fields and respond to them. Moving charges produce magnetic effects, while changing magnetic fields can induce electric fields. These relationships connect phenomena once treated as separate subjects.\n\n## Fields and Maxwell’s equations\nThe modern classical theory is summarised by Maxwell’s equations. Together they describe how charges and currents generate fields, how magnetic monopoles are absent from the classical formulation, and how changing electric and magnetic fields are linked. The equations predict electromagnetic waves that propagate through vacuum at the speed of light. Visible light is one part of the electromagnetic spectrum, alongside radio waves, microwaves, infrared, ultraviolet, X-rays and gamma rays.\n\n## Technology\nElectromagnetism is foundational to electric motors, generators, transformers, antennas, wireless communication, radar, medical imaging and electronic devices. Motors use magnetic forces to convert electrical energy into mechanical motion; generators perform the reverse conversion. Transformers use electromagnetic induction to change alternating-current voltage.\n\n## Modern perspective\nClassical electromagnetism is extraordinarily accurate for many macroscopic applications. At the quantum level, electromagnetic interactions are described by quantum electrodynamics, a central part of the Standard Model of particle physics. Electromagnetic theory also links optics, electricity and magnetism into one coherent framework.",
+    "references": [
+      "https://openstax.org/subjects/science",
+      "https://www.britannica.com/science/electromagnetism"
+    ],
+    "keywords": [
+      "Maxwell",
+      "electricity",
+      "magnetism",
+      "light"
+    ],
+    "id": "MI-0015",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 209,
+    "path": "articles/physics/electromagnetism.md"
+  },
+  {
+    "category": "Physics",
+    "title": "Quantum Mechanics",
+    "slug": "quantum-mechanics",
+    "summary": "The framework describing matter and radiation at atomic and subatomic scales.",
+    "body": "## Why quantum theory is needed\nClassical physics cannot adequately explain several microscopic phenomena, including atomic stability, discrete atomic spectra and the behaviour of light and matter in experiments such as the photoelectric effect. Quantum mechanics provides a mathematical framework for predicting the outcomes of measurements in the microscopic world.\n\n## States and probabilities\nA quantum system is represented by a state, commonly expressed as a wavefunction or state vector. The theory generally predicts probabilities for measurement outcomes rather than assigning definite classical values to every observable before measurement. The wavefunction evolves according to the Schrödinger equation when the system is isolated, while measurement outcomes are governed by the theory’s probability rules.\n\n## Superposition and uncertainty\nA quantum state can be a superposition of different possible measurement states. This does not mean that a particle is simply a tiny classical object secretly taking every path; it means the mathematical state combines alternatives whose interference can affect observed results. The Heisenberg uncertainty principle places limits on the simultaneous precision with which certain pairs of observables, such as position and momentum, can be specified.\n\n## Entanglement and applications\nEntangled systems have correlations that cannot be explained by treating each part as possessing an independent classical state. Experiments have confirmed these correlations and enabled advances in quantum information science. Quantum mechanics underlies semiconductors, lasers, atomic clocks, magnetic resonance and much of modern chemistry. It remains a developing field, especially where quantum theory and gravity must be reconciled.",
+    "references": [
+      "https://openstax.org/subjects/science",
+      "https://www.britannica.com/science/quantum-mechanics"
+    ],
+    "keywords": [
+      "wavefunction",
+      "uncertainty principle",
+      "entanglement"
+    ],
+    "id": "MI-0016",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 244,
+    "path": "articles/physics/quantum-mechanics.md"
+  },
+  {
+    "category": "Mathematics",
+    "title": "Calculus",
+    "slug": "calculus",
+    "summary": "The mathematical study of change, accumulation and the relationships between them.",
+    "body": "## Two central ideas\nCalculus is built around differentiation and integration. Differentiation measures how a quantity changes locally; integration measures accumulated quantity across an interval or region. The two operations are linked by the fundamental theorem of calculus, which connects the derivative of an accumulated quantity to the original function.\n\n## Limits and derivatives\nA limit describes the value a function approaches as its input approaches a specified point. Limits provide the rigorous foundation for derivatives. The derivative of a function at a point is the limit of an average rate of change over increasingly small intervals. Geometrically, it is the slope of the tangent line when the derivative exists. Derivatives are used to analyse speed, acceleration, growth, optimisation and sensitivity.\n\n## Integrals\nA definite integral can represent signed area under a curve, but its broader meaning is accumulation. It can calculate distance from velocity, total mass from density, or total probability from a probability density function. Indefinite integration seeks antiderivatives. Techniques include substitution, integration by parts and partial fractions.\n\n## Applications and extensions\nCalculus is essential in physics, engineering, economics, biology, statistics and machine learning. Differential equations use derivatives to describe systems that change over time, including populations, circuits and fluid motion. Multivariable calculus extends these ideas to functions of several variables, while vector calculus provides tools for fields and flows. The subject is not merely a collection of formulas: it is a language for expressing continuous change and cumulative effects.",
+    "references": [
+      "https://openstax.org/subjects/science",
+      "https://www.britannica.com/science/calculus-mathematics"
+    ],
+    "keywords": [
+      "derivative",
+      "integral",
+      "limits",
+      "mathematics"
+    ],
+    "id": "MI-0017",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 242,
+    "path": "articles/mathematics/calculus.md"
+  },
+  {
+    "category": "Mathematics",
+    "title": "Prime Numbers",
+    "slug": "prime-numbers",
+    "summary": "Natural numbers greater than one that have exactly two positive divisors.",
+    "body": "## Definition\nA prime number is an integer greater than 1 whose only positive divisors are 1 and itself. The first primes are 2, 3, 5, 7, 11 and 13. The number 2 is the only even prime; every other even integer is divisible by 2 and therefore composite. A composite number is an integer greater than 1 that can be expressed as a product of smaller positive integers.\n\n## Fundamental theorem of arithmetic\nEvery integer greater than 1 is either prime or can be written as a product of primes. Moreover, this factorisation is unique apart from the order of the factors. This result makes primes the multiplicative building blocks of the positive integers.\n\n## Distribution\nThere are infinitely many primes. Their distribution becomes less dense among larger integers, but their exact pattern is irregular. The prime number theorem describes their approximate frequency: the number of primes not exceeding a large number x is approximately x divided by the natural logarithm of x. This is an asymptotic estimate, not an exact counting formula.\n\n## Computation and cryptography\nPrime numbers are important in number theory and appear in many areas of mathematics. Some public-key cryptographic systems use arithmetic involving large primes and the difficulty of factoring large composite integers. The security of any deployed cryptographic system depends on the full protocol, key sizes and implementation, not merely on the existence of prime numbers. Research into primes includes primality testing, factorisation, prime gaps and unresolved conjectures such as the Riemann hypothesis.",
+    "references": [
+      "https://openstax.org/subjects/science",
+      "https://www.britannica.com/science/prime-number"
+    ],
+    "keywords": [
+      "number theory",
+      "factorisation",
+      "cryptography"
+    ],
+    "id": "MI-0018",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 250,
+    "path": "articles/mathematics/prime-numbers.md"
+  },
+  {
+    "category": "Biology",
+    "title": "Evolution by Natural Selection",
+    "slug": "evolution-natural-selection",
+    "summary": "A central mechanism of evolution in which heritable traits affecting reproductive success change in frequency across generations.",
+    "body": "## Evolution and populations\nBiological evolution is change in heritable characteristics of populations across generations. Natural selection is one mechanism of evolution. It occurs when individuals vary in traits, some of that variation is heritable, and those traits are associated with differences in survival or reproductive success in a particular environment. Over generations, variants associated with greater reproductive success can become more common.\n\n## Variation and inheritance\nVariation arises through mutation, recombination and other genetic processes. Mutations are changes in genetic material; their effects can be harmful, beneficial or neutral depending on context. Recombination reshuffles existing genetic variants during sexual reproduction. Natural selection acts on phenotypes, while evolutionary change is tracked through changes in inherited variation in populations.\n\n## Adaptation and limits\nAn adaptation is a heritable feature shaped by natural selection because it contributed to reproductive success in ancestral environments. Adaptations are not perfect designs: they reflect historical constraints, trade-offs and changing environments. Natural selection does not plan ahead, and it does not necessarily produce greater complexity. Genetic drift, gene flow and mutation also contribute to evolution.\n\n## Evidence\nEvidence for evolution comes from fossils, comparative anatomy, embryology, biogeography, observed evolutionary change and molecular biology. DNA comparisons reveal patterns of shared ancestry, while fossils document changes and extinctions through geological time. Evolution is a foundational framework in biology, informing ecology, medicine, agriculture and conservation. It explains both the unity of life and its extraordinary diversity.",
+    "references": [
+      "https://openstax.org/subjects/science",
+      "https://evolution.berkeley.edu/evolution-101/"
+    ],
+    "keywords": [
+      "Darwin",
+      "genetics",
+      "adaptation",
+      "biodiversity"
+    ],
+    "id": "MI-0019",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 236,
+    "path": "articles/biology/evolution-natural-selection.md"
+  },
+  {
+    "category": "Biology",
+    "title": "The Cell",
+    "slug": "cell-biology",
+    "summary": "The cell is the basic structural and functional unit of known living organisms.",
+    "body": "## A shared foundation\nAll known living organisms are made of cells. Some organisms, such as many bacteria and archaea, consist of a single cell. Plants, animals, fungi and many other organisms are multicellular, with cells that specialise and cooperate. Cell theory holds that organisms are composed of cells, that the cell is the basic unit of life, and that cells arise from pre-existing cells.\n\n## Cell boundaries and internal organisation\nA cell membrane separates the cell from its surroundings and regulates the movement of substances. The cytoplasm contains water, ions, molecules and, in eukaryotic cells, organelles. Eukaryotic cells have a nucleus that contains most of their genetic material. Mitochondria carry out important stages of cellular respiration. Plant cells typically also contain chloroplasts for photosynthesis and a cell wall outside the membrane. Prokaryotic cells lack a membrane-bound nucleus.\n\n## Information and energy\nDNA stores hereditary information. Genes are expressed through processes that produce functional RNA and proteins. Proteins perform structural, catalytic, transport, signalling and regulatory roles. Cells obtain and use energy through metabolic pathways. Cellular respiration transfers energy from nutrients into forms that can power cellular work; photosynthetic organisms capture light energy and use it to build energy-rich molecules.\n\n## Cooperation and disease\nIn multicellular organisms, cells communicate, divide, differentiate and sometimes undergo programmed cell death. Failures in regulation can contribute to cancer and other diseases. Cell biology is central to medicine, genetics, biotechnology and the study of life itself.",
+    "references": [
+      "https://openstax.org/subjects/science",
+      "https://openstax.org/details/books/biology-2e"
+    ],
+    "keywords": [
+      "DNA",
+      "organelles",
+      "metabolism",
+      "cell theory"
+    ],
+    "id": "MI-0020",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 240,
+    "path": "articles/biology/cell-biology.md"
+  },
+  {
+    "category": "Biology",
+    "title": "DNA and Genetics",
+    "slug": "dna-genetics",
+    "summary": "The molecular basis of heredity and the study of how biological traits are inherited and vary.",
+    "body": "## DNA as hereditary material\nDeoxyribonucleic acid (DNA) is a molecule that stores genetic information in most living organisms. It consists of two strands arranged in a double helix. Each strand is built from nucleotides containing a sugar, phosphate group and one of four bases: adenine, thymine, cytosine or guanine. Complementary base pairing—A with T and C with G—allows DNA to be copied with high fidelity.\n\n## Genes and expression\nA gene is a region of DNA that contributes to a functional product, commonly a protein or functional RNA. During transcription, a DNA sequence is copied into RNA. In protein-coding genes, messenger RNA is translated by ribosomes into a chain of amino acids. Gene expression is regulated, allowing different cell types to use different subsets of the same genome.\n\n## Inheritance and variation\nDuring reproduction, genetic material is passed from parent to offspring. In sexually reproducing organisms, meiosis produces gametes and recombination reshuffles genetic variants. Mutations introduce new variants. The inheritance of many traits is influenced by multiple genes and environmental factors, so simple dominant–recessive models explain only a subset of biological variation.\n\n## Genomics and society\nGenomics studies entire genomes and their interactions. It supports research into ancestry, evolution, disease biology, agriculture and personalised medicine. Genetic information raises important ethical questions involving privacy, consent, discrimination, data ownership and the interpretation of uncertain risk. A genetic association does not automatically establish that a variant causes a condition.",
+    "references": [
+      "https://openstax.org/subjects/science",
+      "https://medlineplus.gov/genetics/understanding/basics/dna/",
+      "https://openstax.org/details/books/biology-2e"
+    ],
+    "keywords": [
+      "genome",
+      "genes",
+      "inheritance",
+      "mutation"
+    ],
+    "id": "MI-0021",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 237,
+    "path": "articles/biology/dna-genetics.md"
+  },
+  {
+    "category": "Earth Science",
+    "title": "Plate Tectonics",
+    "slug": "plate-tectonics",
+    "summary": "The theory that Earth’s outer shell is divided into moving lithospheric plates.",
+    "body": "## The lithosphere in motion\nEarth’s lithosphere consists of the crust and the rigid uppermost mantle. It is divided into plates that move slowly over the more deformable asthenosphere beneath. Plate motions are typically measured in centimetres per year. The theory of plate tectonics unifies observations of earthquakes, volcanoes, mountain belts, ocean-floor features and the movement of continents.\n\n## Plate boundaries\nAt divergent boundaries, plates move apart and new oceanic crust can form, as at mid-ocean ridges. At convergent boundaries, plates move together. One plate may descend beneath another in a process called subduction, or continents may collide and build mountain ranges. At transform boundaries, plates slide laterally past one another, producing earthquakes.\n\n## Driving forces\nPlate motion is associated with forces arising from the cooling and gravitational evolution of Earth’s interior. Slab pull, in which a dense subducting plate sinks and pulls the rest of the plate, is often considered a major driving force. Ridge push and mantle flow also contribute. The system is complex, and the relative importance of forces varies by setting.\n\n## Consequences\nPlate tectonics recycles oceanic lithosphere, helps regulate long-term carbon cycling and shapes continents and ocean basins. It creates many of the world’s major earthquake and volcanic zones. Understanding plate boundaries is essential for assessing geological hazards, although precise prediction of individual earthquakes remains beyond current science.",
+    "references": [
+      "https://www.usgs.gov/programs/earthquake-hazards/plate-tectonics",
+      "https://oceanexplorer.noaa.gov/facts/plate-boundaries.html"
+    ],
+    "keywords": [
+      "geology",
+      "earthquakes",
+      "volcanoes",
+      "continental drift"
+    ],
+    "id": "MI-0022",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 223,
+    "path": "articles/earth-science/plate-tectonics.md"
+  },
+  {
+    "category": "Earth Science",
+    "title": "The Water Cycle",
+    "slug": "water-cycle",
+    "summary": "The continuous movement of water among the atmosphere, land, oceans and living systems.",
+    "body": "## A connected system\nThe water cycle, or hydrological cycle, describes the movement of water through Earth’s atmosphere, surface and subsurface. Water changes location and physical state through evaporation, transpiration, condensation, precipitation, infiltration, runoff, freezing, melting and groundwater flow. The cycle has no single starting point: it is a connected system powered mainly by solar energy and gravity.\n\n## Major processes\nSolar energy causes water to evaporate from oceans, lakes, soils and other wet surfaces. Plants release water vapour through transpiration. As moist air rises and cools, water vapour can condense into cloud droplets or ice crystals. When particles grow sufficiently, water returns to the surface as rain, snow, sleet or hail. Some precipitation flows over land into rivers and lakes; some infiltrates soil and may recharge groundwater.\n\n## Storage and timescales\nWater is stored in oceans, glaciers, ice sheets, lakes, rivers, soil moisture, groundwater and the atmosphere. Residence times vary enormously: atmospheric water may cycle in days, while water in deep groundwater or ice sheets can remain stored for much longer. The ocean is the largest reservoir of Earth’s surface water.\n\n## Human influence\nLand use, dams, irrigation, groundwater extraction, pollution and climate change alter parts of the water cycle. Warming increases the atmosphere’s capacity to hold water vapour and intensifies many aspects of the hydrological cycle, while local precipitation and drought responses vary by region. Water-cycle knowledge supports flood forecasting, water management, agriculture and climate research.",
+    "references": [
+      "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+      "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+    ],
+    "keywords": [
+      "hydrology",
+      "precipitation",
+      "groundwater",
+      "climate"
+    ],
+    "id": "MI-0023",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 238,
+    "path": "articles/earth-science/water-cycle.md"
+  },
+  {
+    "category": "History",
+    "title": "The Neolithic Revolution",
+    "slug": "neolithic-revolution",
+    "summary": "The long, regionally varied transition towards farming, herding and more settled communities.",
+    "body": "## A gradual transformation\nThe term Neolithic Revolution describes major changes in human subsistence and settlement as communities in several regions increasingly cultivated plants, managed animals and developed more permanent settlements. It was not a single event or a universal sequence. The timing, crops, animals and social consequences differed across Southwest Asia, East Asia, Africa, the Americas and other regions.\n\n## Independent developments\nIn Southwest Asia, some communities cultivated wheat and barley and managed sheep, goats, cattle and pigs. In East Asia, rice and millet became important domesticated crops. In the Americas, domestication included maize, beans, squash and other plants, while different societies developed distinct agricultural systems. These processes unfolded over many generations, and hunting, gathering, fishing and farming often coexisted.\n\n## Social consequences\nFood production could support larger and more concentrated populations, food storage, specialised crafts and new forms of social organisation. Permanent or semi-permanent settlements changed patterns of architecture, land use and material culture. Yet farming did not automatically make life easier: some early agricultural populations experienced heavier workloads, narrower diets, infectious disease pressures and new inequalities. Outcomes varied with ecology and social arrangements.\n\n## Historical significance\nThe transition to agriculture reshaped human relationships with plants, animals and landscapes. It contributed to the growth of villages and, much later in some regions, cities and states. Archaeologists study seeds, animal bones, tools, settlement remains and ancient DNA to reconstruct these changes. The concept is most useful when treated as a set of overlapping regional transformations rather than a single global revolution.",
+    "references": [
+      "https://www.britannica.com/topic/Neolithic",
+      "https://www.metmuseum.org/toah/"
+    ],
+    "keywords": [
+      "agriculture",
+      "domestication",
+      "prehistory",
+      "archaeology"
+    ],
+    "id": "MI-0024",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 252,
+    "path": "articles/history/neolithic-revolution.md"
+  },
+  {
+    "category": "History",
+    "title": "The Industrial Revolution",
+    "slug": "industrial-revolution",
+    "summary": "The transformation of production, transport and society driven by mechanisation and new energy systems.",
+    "body": "## Origins and chronology\nThe Industrial Revolution began in Britain in the eighteenth century and spread unevenly to other parts of Europe, North America and the world. It was not a single invention or moment, but a prolonged transformation in how goods were produced, how energy was used and how people worked and lived. Its timing and character differed between industries and regions.\n\n## Technology and production\nMechanised textile production, improvements to steam engines, ironmaking innovations and expanding coal use helped increase productive capacity. Factories brought workers and machines together under coordinated systems of production. Steam-powered railways and ships reduced the time and cost of moving people and goods, helping integrate regional and international markets. Later industrialisation involved electricity, chemicals, steel, internal-combustion engines and new communications technologies.\n\n## Social change\nIndustrialisation accelerated urbanisation and changed patterns of employment, family life and class relations. It created new industrial wealth and expanded the availability of some goods, while also producing dangerous working conditions, child labour, pollution, overcrowded housing and stark inequalities. Labour movements, public-health reforms and political struggles emerged in response.\n\n## Global dimensions\nIndustrial growth was connected to global trade, colonialism, resource extraction and unequal economic relationships. Regions industrialised at different times and under different political conditions. Historians therefore examine not only machines and factories but also finance, empire, labour, environment and state policy. The Industrial Revolution remains central to debates about economic growth, inequality and environmental change.",
+    "references": [
+      "https://www.britannica.com/event/Industrial-Revolution",
+      "https://www.nationalarchives.gov.uk/education/resources/industrial-revolution/"
+    ],
+    "keywords": [
+      "Britain",
+      "technology",
+      "urbanisation",
+      "economic history"
+    ],
+    "id": "MI-0025",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 237,
+    "path": "articles/history/industrial-revolution.md"
+  },
+  {
+    "category": "Philosophy",
+    "title": "Ethics",
+    "slug": "ethics",
+    "summary": "The branch of philosophy concerned with questions about right action, good character and value.",
+    "body": "## Central questions\nEthics investigates how people ought to act, what makes lives go well, and which values should guide individual and collective decisions. It asks whether moral claims can be justified, whether moral principles are universal or context-dependent, and how competing duties and interests should be weighed.\n\n## Major approaches\nConsequentialist theories assess actions by their outcomes. Utilitarianism, a prominent form, evaluates actions by their contribution to overall well-being. Deontological theories emphasise duties, rights or constraints that may apply regardless of consequences. Virtue ethics focuses on character and the cultivation of traits such as courage, honesty and practical wisdom. Care ethics highlights relationships, dependency and responsibilities that can be overlooked by abstract rule-based models.\n\n## Applied ethics\nApplied ethics brings philosophical reasoning to concrete problems in medicine, technology, business, law, the environment and public policy. Questions include informed consent, privacy, animal welfare, climate responsibility, artificial intelligence and the fair distribution of scarce resources. Real cases often involve uncertainty and conflicts between legitimate values.\n\n## Reasoning and disagreement\nEthical arguments require clarity about facts, principles and consequences. Thought experiments can reveal tensions in a theory, but they do not replace evidence about real-world conditions. Reasonable disagreement persists because people may differ about foundational values, the interpretation of duties and the importance assigned to outcomes. Ethics offers tools for examining such disagreements rather than guaranteeing simple answers.",
+    "references": [
+      "https://plato.stanford.edu/entries/ethics-virtue/",
+      "https://www.britannica.com/topic/ethics-philosophy"
+    ],
+    "keywords": [
+      "moral philosophy",
+      "utilitarianism",
+      "virtue ethics",
+      "deontology"
+    ],
+    "id": "MI-0026",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 226,
+    "path": "articles/philosophy/ethics.md"
+  },
+  {
+    "category": "Computing",
+    "title": "The Internet",
+    "slug": "internet",
+    "summary": "A global system of interconnected networks that exchange data using shared protocols.",
+    "body": "## Architecture\nThe Internet is a network of networks. It connects private, public, academic, business and government networks through shared technical standards. Devices communicate by sending data in packets across links and routers. The Internet Protocol provides addressing and routing conventions, while transport protocols such as TCP and UDP support different communication needs.\n\n## Naming and applications\nThe Domain Name System translates human-readable domain names into information used to locate network resources. The World Wide Web is an application that operates over the Internet; it is not synonymous with the Internet itself. The Web uses technologies including URLs, HTTP, browsers and web servers. Email, file transfer, streaming, voice communication and many other services also use Internet infrastructure.\n\n## Resilience and governance\nThe Internet has no single global owner or central switch. Its operation depends on interconnected networks, data centres, submarine cables, terrestrial links, exchange points, standards bodies and operators. Technical coordination is distributed across organisations and communities. This architecture supports resilience, but outages can still occur through physical damage, misconfiguration, software defects, power loss, congestion or attacks.\n\n## Security and society\nEncryption, authentication, software updates and careful network design help protect communications and services. Risks include phishing, malware, data breaches, surveillance and misinformation. The Internet has transformed commerce, science, education, politics and culture, while raising questions about access, privacy, competition, censorship and the governance of digital spaces.",
+    "references": [
+      "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+      "https://www.rfc-editor.org/rfc/rfc791"
+    ],
+    "keywords": [
+      "networking",
+      "TCP/IP",
+      "World Wide Web",
+      "cybersecurity"
+    ],
+    "id": "MI-0027",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 227,
+    "path": "articles/computing/internet.md"
+  },
+  {
+    "category": "Economics",
+    "title": "Supply and Demand",
+    "slug": "supply-and-demand",
+    "summary": "A foundational economic model explaining how buyers and sellers interact in markets.",
+    "body": "## Demand\nDemand describes the relationship between the price of a good or service and the quantity consumers are willing and able to buy over a given period, holding other relevant factors constant. In the standard model, quantity demanded tends to fall as price rises. Demand can also change because of income, preferences, expectations, population, and the prices of related goods.\n\n## Supply\nSupply describes the relationship between price and the quantity producers are willing and able to sell. A higher price often makes production more attractive, so quantity supplied tends to rise, other things equal. Production costs, technology, taxes, subsidies, expectations and the number of sellers can shift supply.\n\n## Market equilibrium\nIn the basic competitive model, equilibrium occurs where quantity demanded equals quantity supplied. A price above equilibrium creates excess supply; a price below equilibrium creates excess demand. Market adjustment is a useful model, but real markets may feature market power, information problems, externalities, regulation, rigidities and unequal bargaining power.\n\n## Uses and limits\nSupply-and-demand analysis helps explain price changes, shortages, surpluses, taxes and policy interventions. It is a model rather than a universal description of every market. Its predictions depend on assumptions about competition, information, preferences and the ability of prices and quantities to adjust. Good economic analysis states those assumptions and considers who gains, who loses and what effects are not reflected in market prices.",
+    "references": [
+      "https://www.core-econ.org/the-economy/",
+      "https://www.britannica.com/money/supply-and-demand"
+    ],
+    "keywords": [
+      "microeconomics",
+      "markets",
+      "equilibrium",
+      "prices"
+    ],
+    "id": "MI-0028",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 229,
+    "path": "articles/economics/supply-and-demand.md"
+  },
+  {
+    "category": "Geography",
+    "title": "Climate and Weather",
+    "slug": "climate-and-weather",
+    "summary": "Weather describes short-term atmospheric conditions; climate describes statistical patterns over longer periods.",
+    "body": "## Distinguishing the terms\nWeather refers to the state of the atmosphere at a particular time and place, including temperature, precipitation, humidity, wind, cloud and pressure. Climate describes the statistical behaviour of weather over longer periods, commonly assessed using multi-decade records. Climate includes averages, variability, extremes and seasonal patterns.\n\n## The climate system\nEarth’s climate system includes the atmosphere, oceans, land, ice and living systems. Solar energy is distributed unevenly by latitude, season and surface conditions. Atmospheric and oceanic circulation move heat and moisture around the planet. Greenhouse gases absorb and emit infrared radiation, influencing the temperature of the lower atmosphere and surface. Clouds, aerosols, vegetation, ice and ocean processes affect the system through feedbacks.\n\n## Climate change\nEarth’s climate has changed throughout geological history because of natural factors such as orbital variations, volcanic activity and changes in solar output. The rapid warming observed since the industrial era is primarily caused by human activities, especially greenhouse-gas emissions from fossil-fuel use, land-use change and industrial processes. The resulting changes include rising global average temperatures, sea-level rise, shifting precipitation patterns and changes in the frequency or intensity of some extremes.\n\n## Why the distinction matters\nA cold day does not disprove global warming, just as a hot day alone does not establish it. Climate conclusions are based on long-term observations, physical theory and multiple independent lines of evidence. Weather forecasts address near-term conditions; climate projections explore possible long-term outcomes under different emissions and policy pathways.",
+    "references": [
+      "https://www.ipcc.ch/report/ar6/syr/",
+      "https://www.noaa.gov/education/resource-collections/weather-atmosphere/weather-vs-climate"
+    ],
+    "keywords": [
+      "meteorology",
+      "climate science",
+      "greenhouse effect"
+    ],
+    "id": "MI-0029",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 243,
+    "path": "articles/geography/climate-and-weather.md"
+  },
+  {
+    "category": "Medicine & Health",
+    "title": "The Human Immune System",
+    "slug": "immune-system",
+    "summary": "A network of cells, tissues, organs and molecules that protects the body against infection and other threats.",
+    "body": "## Two interacting systems\nThe immune system detects and responds to infectious agents and other potentially harmful material. It is often described in terms of innate and adaptive immunity. Innate immunity provides rapid, broadly targeted responses through physical barriers, chemical conditions, immune cells and inflammatory pathways. Adaptive immunity develops highly specific responses involving lymphocytes and can generate immunological memory.\n\n## Innate defences\nSkin and mucous membranes form important barriers. If pathogens cross these barriers, cells such as macrophages and neutrophils can engulf microbes, while other immune cells coordinate inflammatory responses. Complement proteins and signalling molecules help identify threats and recruit immune activity. Inflammation is protective, but excessive or misdirected inflammation can damage tissues.\n\n## Adaptive immunity\nB lymphocytes can develop into cells that produce antibodies, proteins that bind specific targets. T lymphocytes include helper cells that coordinate responses and cytotoxic cells that can destroy infected cells. Some activated B and T cells become memory cells, enabling a faster response after later exposure to the same antigen. Vaccination uses this capacity to prepare immune responses without requiring the person to experience the full disease.\n\n## Balance and disorders\nImmune function must distinguish threats from the body’s own tissues while avoiding excessive responses. Allergies involve responses to usually harmless substances; autoimmune diseases involve immune attacks on the body’s own components; immunodeficiencies reduce the ability to resist infection. The immune system is complex and varies with age, genetics, environment and health. This article is educational and is not a substitute for clinical advice.",
+    "references": [
+      "https://www.niaid.nih.gov/research/immune-system-overview",
+      "https://medlineplus.gov/immunesystem.html"
+    ],
+    "keywords": [
+      "immunity",
+      "antibodies",
+      "vaccines",
+      "lymphocytes"
+    ],
+    "id": "MI-0030",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 250,
+    "path": "articles/medicine-health/immune-system.md"
+  },
+  {
+    "category": "Technology",
+    "title": "Artificial Intelligence",
+    "slug": "artificial-intelligence",
+    "summary": "The field of computing concerned with systems that perform tasks associated with aspects of human intelligence.",
+    "body": "## Definition and scope\nArtificial intelligence (AI) is a broad field concerned with building computational systems that perform tasks such as perception, language processing, prediction, planning, reasoning and decision support. AI is not one technique. It includes symbolic methods, statistical learning, search, optimisation, robotics and systems that combine several approaches.\n\n## Machine learning\nMachine learning is a major subfield in which systems learn patterns from data or experience rather than relying only on hand-written rules. In supervised learning, models are trained using examples with target labels. Unsupervised methods identify structure in data without supplied labels. Reinforcement learning studies how an agent can learn actions through interaction and feedback. The performance of a model depends on data quality, objective design, evaluation and deployment conditions.\n\n## Modern generative systems\nGenerative AI systems create outputs such as text, images, audio or code by learning statistical patterns from training data. Large language models generate text by estimating likely continuations in context. Their fluent outputs can be useful, but fluency is not proof of factual accuracy, reasoning reliability or source verification. Systems can produce fabricated claims, reflect biases in data and fail unpredictably on unfamiliar tasks.\n\n## Benefits, risks and governance\nAI can support scientific research, accessibility, translation, medicine, logistics and creative work. Risks include privacy violations, discrimination, security vulnerabilities, labour disruption, concentration of power and the spread of misleading content. Responsible deployment requires testing, monitoring, transparency appropriate to context, human accountability, data protection and mechanisms for appeal or correction. AI should be evaluated against the actual task and consequences, not broad claims of intelligence.",
+    "references": [
+      "https://www.nist.gov/artificial-intelligence",
+      "https://www.oecd.org/en/topics/policy-issues/artificial-intelligence.html"
+    ],
+    "keywords": [
+      "machine learning",
+      "generative AI",
+      "algorithms",
+      "robotics"
+    ],
+    "id": "MI-0031",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 260,
+    "path": "articles/technology/artificial-intelligence.md"
+  },
+  {
+    "category": "Environment",
+    "title": "Biodiversity",
+    "slug": "biodiversity",
+    "summary": "The variety of life at genetic, species and ecosystem levels.",
+    "body": "## Meaning\nBiodiversity refers to variation among living organisms and the ecological systems of which they are part. It is commonly considered at three interconnected levels: genetic diversity within species, diversity among species, and diversity of ecosystems. Biodiversity includes not only rare or charismatic organisms but also microbes, fungi, plants, animals and the relationships that connect them.\n\n## Why it matters\nBiodiversity contributes to ecosystem processes such as pollination, nutrient cycling, soil formation, water purification and the regulation of pests and diseases. People also value nature for cultural, spiritual, recreational, scientific and economic reasons. The benefits that ecosystems provide to people are often described as ecosystem services, although this framework does not capture every cultural or intrinsic value of living systems.\n\n## Threats\nMajor direct drivers of biodiversity loss include land- and sea-use change, direct exploitation of organisms, climate change, pollution and invasive alien species. These pressures interact. Habitat fragmentation can isolate populations, while climate change can shift suitable ranges and alter seasonal relationships among species. Small populations may face greater risks from inbreeding and random environmental events.\n\n## Conservation\nConservation approaches include protected areas, habitat restoration, sustainable harvesting, pollution reduction, invasive-species management, species recovery programmes and the protection of Indigenous and local stewardship. Effective conservation depends on ecological evidence, long-term monitoring and fair governance. Biodiversity is dynamic, and conservation aims to maintain ecological resilience and prevent avoidable extinctions while recognising the needs and rights of people.",
+    "references": [
+      "https://www.cbd.int/",
+      "https://www.ipbes.net/global-assessment"
+    ],
+    "keywords": [
+      "ecosystems",
+      "conservation",
+      "species",
+      "extinction"
+    ],
+    "id": "MI-0032",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 237,
+    "path": "articles/environment/biodiversity.md"
+  },
+  {
+    "category": "Law & Society",
+    "title": "The Rule of Law",
+    "slug": "rule-of-law",
+    "summary": "The principle that public power should be exercised under publicly known, consistently applied and independently enforced law.",
+    "body": "## Core principle\nThe rule of law is a political and legal principle that government and private persons are subject to law. It contrasts with arbitrary rule, in which power is exercised without meaningful legal constraint. A rule-of-law system requires laws to be accessible, sufficiently clear, prospective in ordinary circumstances and applied through fair procedures.\n\n## Institutions and safeguards\nImportant features commonly associated with the rule of law include equality before the law, independent courts, access to justice, procedural fairness, legal certainty and limits on arbitrary public power. Separation of powers and accountable public institutions can help prevent the concentration or misuse of authority. The precise institutional arrangements differ among legal systems.\n\n## Not merely rule by law\nA government can use legislation as an instrument of control without respecting substantive rule-of-law principles. The existence of written laws alone is therefore insufficient. The quality of laws, the fairness of their application, the independence of adjudication and the ability to challenge unlawful action all matter.\n\n## Importance and debate\nThe rule of law supports predictable social and economic relations, protects rights and provides peaceful methods for resolving disputes. Scholars and institutions disagree about how far the concept should include substantive rights, democratic legitimacy and social justice in addition to formal legal procedures. It is best understood as a family of principles that constrain power and make legal authority accountable.",
+    "references": [
+      "https://www.un.org/ruleoflaw/what-is-the-rule-of-law/",
+      "https://www.worldjusticeproject.org/about-us/overview/what-rule-law"
+    ],
+    "keywords": [
+      "justice",
+      "constitutions",
+      "courts",
+      "human rights"
+    ],
+    "id": "MI-0033",
+    "status": "draft-ready-for-editorial-review",
+    "last_researched": "2026-11-27",
+    "word_count": 228,
+    "path": "articles/law-society/rule-of-law.md"
+  }
+]
