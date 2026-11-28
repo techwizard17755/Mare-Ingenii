@@ -1,0 +1,631 @@
+{
+  "nodes": [
+    {
+      "id": "MI-0001",
+      "title": "The Solar System",
+      "category": "Astronomy"
+    },
+    {
+      "id": "MI-0002",
+      "title": "The Sun",
+      "category": "Astronomy"
+    },
+    {
+      "id": "MI-0003",
+      "title": "Mercury",
+      "category": "Astronomy"
+    },
+    {
+      "id": "MI-0004",
+      "title": "Venus",
+      "category": "Astronomy"
+    },
+    {
+      "id": "MI-0005",
+      "title": "Earth",
+      "category": "Astronomy"
+    },
+    {
+      "id": "MI-0006",
+      "title": "Mars",
+      "category": "Astronomy"
+    },
+    {
+      "id": "MI-0007",
+      "title": "Jupiter",
+      "category": "Astronomy"
+    },
+    {
+      "id": "MI-0008",
+      "title": "Saturn",
+      "category": "Astronomy"
+    },
+    {
+      "id": "MI-0009",
+      "title": "Uranus",
+      "category": "Astronomy"
+    },
+    {
+      "id": "MI-0010",
+      "title": "Neptune",
+      "category": "Astronomy"
+    },
+    {
+      "id": "MI-0011",
+      "title": "Stars",
+      "category": "Astronomy"
+    },
+    {
+      "id": "MI-0012",
+      "title": "Galaxies",
+      "category": "Astronomy"
+    },
+    {
+      "id": "MI-0013",
+      "title": "Classical Mechanics",
+      "category": "Physics"
+    },
+    {
+      "id": "MI-0014",
+      "title": "Thermodynamics",
+      "category": "Physics"
+    },
+    {
+      "id": "MI-0015",
+      "title": "Electromagnetism",
+      "category": "Physics"
+    },
+    {
+      "id": "MI-0016",
+      "title": "Quantum Mechanics",
+      "category": "Physics"
+    },
+    {
+      "id": "MI-0017",
+      "title": "Calculus",
+      "category": "Mathematics"
+    },
+    {
+      "id": "MI-0018",
+      "title": "Prime Numbers",
+      "category": "Mathematics"
+    },
+    {
+      "id": "MI-0019",
+      "title": "Evolution by Natural Selection",
+      "category": "Biology"
+    },
+    {
+      "id": "MI-0020",
+      "title": "The Cell",
+      "category": "Biology"
+    },
+    {
+      "id": "MI-0021",
+      "title": "DNA and Genetics",
+      "category": "Biology"
+    },
+    {
+      "id": "MI-0022",
+      "title": "Plate Tectonics",
+      "category": "Earth Science"
+    },
+    {
+      "id": "MI-0023",
+      "title": "The Water Cycle",
+      "category": "Earth Science"
+    },
+    {
+      "id": "MI-0024",
+      "title": "The Neolithic Revolution",
+      "category": "History"
+    },
+    {
+      "id": "MI-0025",
+      "title": "The Industrial Revolution",
+      "category": "History"
+    },
+    {
+      "id": "MI-0026",
+      "title": "Ethics",
+      "category": "Philosophy"
+    },
+    {
+      "id": "MI-0027",
+      "title": "The Internet",
+      "category": "Computing"
+    },
+    {
+      "id": "MI-0028",
+      "title": "Supply and Demand",
+      "category": "Economics"
+    },
+    {
+      "id": "MI-0029",
+      "title": "Climate and Weather",
+      "category": "Geography"
+    },
+    {
+      "id": "MI-0030",
+      "title": "The Human Immune System",
+      "category": "Medicine & Health"
+    },
+    {
+      "id": "MI-0031",
+      "title": "Artificial Intelligence",
+      "category": "Technology"
+    },
+    {
+      "id": "MI-0032",
+      "title": "Biodiversity",
+      "category": "Environment"
+    },
+    {
+      "id": "MI-0033",
+      "title": "The Rule of Law",
+      "category": "Law & Society"
+    }
+  ],
+  "edges": [
+    {
+      "from": "MI-0001",
+      "to": "MI-0002",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0001",
+      "to": "MI-0003",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0001",
+      "to": "MI-0004",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0001",
+      "to": "MI-0005",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0001",
+      "to": "MI-0006",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0001",
+      "to": "MI-0007",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0001",
+      "to": "MI-0008",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0001",
+      "to": "MI-0009",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0001",
+      "to": "MI-0010",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0002",
+      "to": "MI-0001",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0002",
+      "to": "MI-0005",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0003",
+      "to": "MI-0001",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0003",
+      "to": "MI-0002",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0003",
+      "to": "MI-0004",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0003",
+      "to": "MI-0005",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0003",
+      "to": "MI-0006",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0003",
+      "to": "MI-0007",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0003",
+      "to": "MI-0008",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0003",
+      "to": "MI-0009",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0003",
+      "to": "MI-0010",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0004",
+      "to": "MI-0001",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0004",
+      "to": "MI-0002",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0004",
+      "to": "MI-0003",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0004",
+      "to": "MI-0005",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0004",
+      "to": "MI-0006",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0004",
+      "to": "MI-0007",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0004",
+      "to": "MI-0008",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0004",
+      "to": "MI-0009",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0004",
+      "to": "MI-0010",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0005",
+      "to": "MI-0001",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0005",
+      "to": "MI-0002",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0005",
+      "to": "MI-0003",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0005",
+      "to": "MI-0004",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0005",
+      "to": "MI-0006",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0005",
+      "to": "MI-0007",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0005",
+      "to": "MI-0008",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0005",
+      "to": "MI-0009",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0005",
+      "to": "MI-0010",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0006",
+      "to": "MI-0001",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0006",
+      "to": "MI-0002",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0006",
+      "to": "MI-0003",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0006",
+      "to": "MI-0004",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0006",
+      "to": "MI-0005",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0006",
+      "to": "MI-0007",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0006",
+      "to": "MI-0008",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0006",
+      "to": "MI-0009",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0006",
+      "to": "MI-0010",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0007",
+      "to": "MI-0001",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0007",
+      "to": "MI-0002",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0007",
+      "to": "MI-0003",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0007",
+      "to": "MI-0004",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0007",
+      "to": "MI-0005",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0007",
+      "to": "MI-0006",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0007",
+      "to": "MI-0008",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0007",
+      "to": "MI-0009",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0007",
+      "to": "MI-0010",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0008",
+      "to": "MI-0001",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0008",
+      "to": "MI-0002",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0008",
+      "to": "MI-0003",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0008",
+      "to": "MI-0004",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0008",
+      "to": "MI-0005",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0008",
+      "to": "MI-0006",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0008",
+      "to": "MI-0007",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0008",
+      "to": "MI-0009",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0008",
+      "to": "MI-0010",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0009",
+      "to": "MI-0001",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0009",
+      "to": "MI-0002",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0009",
+      "to": "MI-0003",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0009",
+      "to": "MI-0004",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0009",
+      "to": "MI-0005",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0009",
+      "to": "MI-0006",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0009",
+      "to": "MI-0007",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0009",
+      "to": "MI-0008",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0009",
+      "to": "MI-0010",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0010",
+      "to": "MI-0001",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0010",
+      "to": "MI-0002",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0010",
+      "to": "MI-0003",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0010",
+      "to": "MI-0004",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0010",
+      "to": "MI-0005",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0010",
+      "to": "MI-0006",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0010",
+      "to": "MI-0007",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0010",
+      "to": "MI-0008",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0010",
+      "to": "MI-0009",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0011",
+      "to": "MI-0002",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0012",
+      "to": "MI-0001",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0012",
+      "to": "MI-0011",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0013",
+      "to": "MI-0016",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0014",
+      "to": "MI-0011",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0022",
+      "to": "MI-0005",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0023",
+      "to": "MI-0005",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0026",
+      "to": "MI-0031",
+      "type": "mentions"
+    },
+    {
+      "from": "MI-0029",
+      "to": "MI-0005",
+      "type": "mentions"
+    }
+  ]
+}
