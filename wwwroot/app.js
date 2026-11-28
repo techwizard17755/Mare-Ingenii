@@ -7,7 +7,7 @@ async function getCatalogue(){
 }
 async function load(q=''){
  let data=[];
- if(!q.trim()){
+ if(!q.trim()&&!location.hostname.endsWith('github.io')){
   try{const r=await fetch('api/articles',{signal:AbortSignal.timeout(1500)});if(r.ok)data=await r.json()}catch{}
  }
  if(!data.length){
