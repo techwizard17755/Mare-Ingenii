@@ -1,5 +1,54 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mare Ingenii</title><link rel="stylesheet" href="/styles.css"></head>
-<body><header class="top"><a class="brand" href="/"><span>M</span><div><b>MARE INGENII</b><small>Ocean of Knowledge</small></div></a><nav><a href="#subjects">Subjects</a><a href="#articles">Articles</a><a href="#studio">Editorial Studio</a></nav></header>
-<main><section class="hero"><p>AN OPEN FIELD OF HUMAN KNOWING</p><h1>Explore the structure of knowledge.</h1><form id="search"><input id="query" placeholder="Search Mare Ingenii"><button>Search</button></form></section>
-<section id="subjects" class="subjects"><h2>Featured disciplines</h2><div class="cards" id="categories"></div></section><section id="articles"><h2>Knowledge library</h2><div id="results" class="articles"></div></section>
-<section id="studio" class="studio"><h2>Editorial Studio</h2><p>The imported starter collection remains private and draft status until explicit publication approval.</p></section></main><script src="/app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <title>Mare Ingenii — Ocean of Knowledge</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><span>MI</span><div><b>MARE INGENII</b><small>Ocean of Knowledge</small></div></a>
+    <nav><a href="#subjects">Subjects</a><a href="#articles">Library</a><a href="#studio">Editorial Studio</a></nav>
+    <button class="edition">Edition 2026 <i></i></button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="kicker"><i></i> A GLOBAL ENCYCLOPAEDIA</p>
+        <h1>The world,<br><em>illuminated.</em></h1>
+        <p class="lede">Explore humanity’s knowledge through carefully organised ideas, disciplines and connections.</p>
+        <form id="search" class="search">
+          <label for="query">Search the encyclopaedia</label>
+          <div><input id="query" placeholder="Search subjects, articles or concepts"><button>Explore <span>→</span></button></div>
+        </form>
+      </div>
+      <aside class="hero-orbit" aria-label="Knowledge disciplines">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="orb core"><b>Knowledge</b><small>Interconnected</small></div>
+        <div class="orb o1">Physics</div><div class="orb o2">History</div><div class="orb o3">Life</div><div class="orb o4">Culture</div>
+      </aside>
+    </section>
+
+    <section class="discovery" id="subjects">
+      <header><div><p>DISCIPLINES</p><h2>Begin with a field of knowledge</h2></div><a href="#articles">Explore all subjects <span>→</span></a></header>
+      <div class="cards" id="categories"></div>
+    </section>
+
+    <section class="library" id="articles">
+      <aside class="library-intro"><p>KNOWLEDGE LIBRARY</p><h2>A growing atlas of understanding</h2><div class="metric"><strong>33</strong><span>starter articles</span></div><p class="caption">Imported drafts remain private until editorial verification and explicit approval.</p></aside>
+      <div><header class="library-head"><h3>Recently organised</h3><span>Selected for discovery</span></header><div id="results" class="articles"></div></div>
+    </section>
+
+    <section class="studio" id="studio">
+      <div><p>EDITORIAL STUDIO</p><h2>Knowledge deserves care.</h2></div>
+      <p>The private editorial workflow requires verification, source review and explicit publication approval. No imported draft is published automatically.</p>
+      <a href="./README-FOUNDATION.md">Read the platform brief <span>→</span></a>
+    </section>
+  </main>
+  <footer><a class="brand inverse" href="./"><span>MI</span><div><b>MARE INGENII</b><small>Ocean of Knowledge</small></div></a><p>Preserving and connecting human knowledge.</p><span>Edition 2026</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
